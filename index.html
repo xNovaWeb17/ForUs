@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password</title>
+    
+    <style>
+        /* 🎨 จัดหน้าเว็บให้ทุกอย่างอยู่ตรงกลางหน้าจอ */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #c083e7; /* สีพื้นหลังเทาอ่อน */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* 📦 กรอบการ์ดหลัก */
+        .login-card {
+            background-color: #ffffff;
+            border-radius: 16px;
+            padding: 30px 20px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            max-width: 350px;
+            width: 100%;
+            text-align: center;
+        }
+
+        /* 🖼️ 1. ตกแต่งภาพเคลื่อนไหว (บนสุด) */
+        .login-card img {
+            width: 100%;
+            max-width: 180px; /* จำกัดขนาดรูปไม่ให้ใหญ่เกินไป */
+            height: auto;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        /* 🔤 2. ตกแต่งข้อความหลัก (ตรงกลาง) */
+        .main-title {
+            font-size: 22px;
+            color: #2c3e50;
+            font-weight: bold;
+            margin: 0 0 20px 0;
+            line-height: 1.4;
+        }
+
+        /* 🔒 3. โซนกรอกรหัสผ่าน (ล่างสุด) */
+        .password-zone {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        /* ช่องพิมพ์รหัสผ่าน */
+        .password-input {
+            width: 100%;
+            padding: 12px;
+            font-size: 16px;
+            border: 2px solid #dcdde1;
+            border-radius: 8px;
+            box-sizing: border-box;
+            outline: none;
+            text-align: center; /* ให้รหัสที่พิมพ์อยู่ตรงกลาง */
+            transition: border-color 0.2s;
+        }
+
+        /* ตอนคลิกพิมพ์ให้กล่องเปลี่ยนเป็นสีฟ้า */
+        .password-input:focus {
+            border-color: #3498db;
+        }
+
+        /* ปุ่มกดตกลง */
+        .submit-btn {
+            background-color: #5e18d0;
+            color: rgb(255, 255, 255);
+            font-size: 16px;
+            font-weight: bold;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .submit-btn:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-card">
+        
+        <img src="https://media1.tenor.com/m/1nIDXbABxgsAAAAd/gif-gifkk.gif" alt="love">
+        
+        <h1 class="main-title">คำใบ้<br>วันครบรอบ 4 ตัว❤️</h1>
+        
+        <div class="password-zone">
+            <input type="password" id="pwdInput" class="password-input" placeholder="ใส่รหัสผ่านตรงนี้...">
+            
+            <button class="submit-btn" onclick="checkPassword()">ยืนยันรหัสผ่าน</button>
+        </div>
+
+    </div>
+
+    <script>
+        // 1. ตั้งรหัสผ่านที่ถูกต้องตรงนี้
+        const MY_PASSWORD = "0606"; 
+
+        // 2. ฟังก์ชันเช็กรหัสเมื่อกดปุ่ม
+        function checkPassword() {
+            // ดึงข้อความที่ผู้ใช้พิมพ์ในช่องมารวมไว้ในตัวแปร
+            let userTyped = document.getElementById("pwdInput").value;
+
+            // ถ้ารหัสผ่านถูกต้อง
+            if (userTyped === MY_PASSWORD) {
+                window.location.href = "next.html"; // วาร์ปส่งตัวไปยังหน้าถัดไป
+            } 
+            // ถ้ารหัสผ่านผิด
+            else {
+                alert("❌ ลองใหม่! ผิดได้ไงงง");
+                // ล้างข้อความในช่องพิมพ์ทิ้งเพื่อให้พิมพ์ใหม่ได้ง่ายขึ้น
+                document.getElementById("pwdInput").value = ""; 
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    
+    <style>
+        /* 🎨 จัดตำแหน่งทุกอย่างให้อยู่กึ่งกลางหน้าจอเป๊ะๆ */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #afcefd; /* สีพื้นหลังเทาอมฟ้าอ่อนๆ ดูสบายตา */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh; /* ให้ความสูงเต็มหน้าจอพอดี */
+            margin: 0;
+            text-align: center;
+        }
+
+        /* 🔤 ตกแต่งตัวอักษรหลัก (หัวข้อใหญ่) */
+        .main-title {
+            font-size: 3rem;       /* ขนาดตัวใหญ่สะดุดตา */
+            color: #2c3e50;        /* สีน้ำเงินเข้มหรูๆ */
+            margin-bottom: 10px;   /* ระยะห่างด้านล่าง */
+        }
+
+        /* 📝 ตกแต่งตัวอักษรรอง (คำอธิบายย่อย) */
+        .sub-title {
+            font-size: 1.2rem;
+            color: #21418c;        /* สีเทา */
+            margin-bottom: 30px;   /* ระยะห่างก่อนถึงปุ่ม */
+        }
+
+        /* 🔘 ตกแต่งปุ่มกด */
+        .action-btn {
+            background-color: #a200ff; /* สีม่วง */
+            color: rgb(0, 0, 0);              /* ตัวอักษรสีดำ */
+            font-size: 18px;
+            font-weight: bold;
+            padding: 15px 40px;        /* เว้นระยะรอบตัวอักษรในปุ่ม */
+            border: none;              /* ลบเส้นขอบ */
+            border-radius: 8px;        /* ทำมุมโค้งมน */
+            cursor: pointer;           /* เปลี่ยนลูกศรเมาส์เป็นรูปมือเมื่อชี้ */
+            box-shadow: 0 4px 6px rgba(52, 152, 219, 0.3); /* ใส่เงาสีฟ้าจางๆ */
+            transition: all 0.2s ease; /* ทำให้เอฟเฟกต์ตอนชี้เมาส์นุ่มนวลขึ้น */
+        }
+
+        /* ✨ ลูกเล่นตอนเอาเมาส์ไปชี้ที่ปุ่ม (Hover) */
+        .action-btn:hover {
+            background-color: #2980b9; /* เปลี่ยนเป็นสีฟ้าเข้มขึ้น */
+            transform: translateY(-2px); /* ให้ปุ่มลอยขึ้นมาเล็กน้อย */
+            box-shadow: 0 6px 12px rgba(52, 152, 219, 0.4); /* เงาเข้มขึ้น */
+        }
+
+        /* 💥 ลูกเล่นตอนใช้นิ้วจิ้ม หรือตอนคลิกเมาส์ค้าง (Active) */
+        .action-btn:active {
+            transform: translateY(1px); /* ให้ปุ่มยุบลงไปนิดนึง เหมือนกดปุ่มจริง */
+        }
+    </style>
+    
+</head>
+<body>
+
+    <h1 class="main-title">แหม่ จำได้ด้วย น่ารักจังง</h1>
+    
+    <p class="sub-title">ทีนี้ลองกดปุ่มดูนะ</p>
+
+    <button class="action-btn" onclick="clickAction()">Press</button>
+
+    <script>
+        // ⚙️ ส่วนของ JavaScript: สั่งว่าถ้ากดปุ่มแล้วจะให้เกิดอะไรขึ้น
+        function clickAction() {
+                                    
+            // 💡 ทริคเพิ่มเติม: ถ้าอยากให้กดแล้วเปลี่ยนหน้าไป next.html
+            window.location.href = "second.html";
+        }
+    </script>
+
+</body>
+</html>

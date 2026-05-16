@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าแรก - มีภาพและปุ่มไปต่อ</title>
+    
+    <style>
+        /* 🎨 จัดสิ่งของทั้งหมดให้อยู่กึ่งกลางหน้าจอ */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f5f6fa; /* สีพื้นหลังเทาอ่อนดูสะอาดตา */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* 📦 จัดการกรอบล้อมรอบรูปภาพและข้อความบรรยาย (สร้างเป็นการ์ด) */
+        .image-card {
+            background-color: #ffffff;
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            max-width: 350px; /* ล็อกความกว้างไม่ให้รูปใหญ่เกินไป */
+            text-align: center;
+            margin-bottom: 30px; /* เว้นระยะห่างด้านล่างก่อนถึงปุ่ม */
+        }
+
+        /* 🖼️ ตกแต่งตัวรูปภาพ หรือ GIF */
+        .image-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px; /* ทำมุมรูปให้โค้งมนดูนุ่มนวล */
+        }
+
+        /* 🔤 ตกแต่งตัวอักษรใต้ภาพ */
+        .image-card figcaption {
+            margin-top: 15px;
+            font-size: 18px;
+            color: #2c3e50;
+            font-weight: bold;
+            line-height: 1.5;
+        }
+
+        /* 🔘 ตกแต่งปุ่มกดไปต่อ */
+        .next-btn {
+            background-color: #2ecc71; /* ปุ่มสีเขียวดูสบายตา */
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            padding: 14px 45px;
+            border: none;
+            border-radius: 50px; /* ทำปุ่มเป็นรูปทรงมนรี */
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(46, 204, 113, 0.3);
+            transition: all 0.2s ease;
+        }
+
+    </style>
+</head>
+<body>
+
+    <figure class="image-card">
+        <img src="https://media.tenor.com/5hNFjHWQYKQAAAAi/bubu-dudu-sseeyall.gif" alt="LoveU">
+        
+        <figcaption>วันนี้วันครบรอบ🎉 อยู่ให้เค้ารักไปนานๆนะ เค้ารักเธอมากที่สุดเลยยย❤️</figcaption>
+    </figure>
+
+</body>
+</html>
